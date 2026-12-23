@@ -1,0 +1,46 @@
+<header class="navbar">
+  <div class="nav-container">
+
+    <a href="#home" class="logo" (click)="navigateTo('home', $event)">Dharshini<span>.</span></a>
+
+    <button
+      class="menu-toggle"
+      (click)="menuOpen = !menuOpen"
+      [attr.aria-expanded]="menuOpen"
+      aria-label="Toggle navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links" [class.open]="menuOpen">
+
+      <a href="#home"
+         [class.active]="activeSection === 'home'"
+         (click)="navigateTo('home', $event)">Home</a>
+
+      <a href="#about"
+         [class.active]="activeSection === 'about'"
+         (click)="navigateTo('about', $event)">About</a>
+
+      <a href="#education"
+         [class.active]="activeSection === 'education'"
+         (click)="navigateTo('education', $event)">Education</a>
+
+      <a href="#skills"
+         [class.active]="activeSection === 'skills'"
+         (click)="navigateTo('skills', $event)">Skills</a>
+
+      <a href="#projects"
+         [class.active]="activeSection === 'projects'"
+         (click)="navigateTo('projects', $event)">Projects</a>
+
+      <a href="#contact"
+         class="contact-link"
+         [class.active]="activeSection === 'contact'"
+         (click)="navigateTo('contact', $event)">Contact Me</a>
+
+    </nav>
+  </div>
+</header>
